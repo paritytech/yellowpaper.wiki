@@ -16,7 +16,7 @@ The Yellow Paper Committee is a minimally-funded, constitutionally-driven DAO ch
 The minimal funding is used for two things:
 
 - Paying to have the source code updated from a (less-formal) EIP specification;
-- paying travel and accommodation expenses of the organisation's committee members for a physical general meeting.
+- paying travel and accommodation expenses of the Ethereum implementers for a physical meeting.
 
 The DAO's constitution essentially describes the critical aspects of the present document.
 
