@@ -11,7 +11,7 @@ The Yellow Paper Committee exists as a means of managing this evolution while ma
 
 ## Overview
 
-The Yellow Paper Committee is a minimally-funded, constitutionally-driven DAO charged with only one task: providing an up to date hash of the git branch containing the latest canonical source code for the non-implementation specific specification of the Ethereum protocol.
+The Yellow Paper Committee is a minimally-funded, constitutionally-driven DAO charged with only one task: providing an up to date hash of the git branch containing the latest canonical source code for the non-implementation specific specification of the Ethereum protocol. It works in concert with the EIP process and acts as a final decision-making body.
 
 The minimal funding is used for two things:
 
