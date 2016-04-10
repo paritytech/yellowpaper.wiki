@@ -1,5 +1,5 @@
 # Yellow Paper Committee
-#### A blockchain-based organisation to manage the evolution of the Yellow Paper.
+#### A blockchain-based organisation to manage the evolution of the Ethereum protocol specification.
 
 ## Introduction
 
